@@ -29,13 +29,12 @@ Elle possède les fonctions suivantes :
 
 # 5  Vues 3D
 
-# 6 NOMENCLATURE
+# 6  Nomenclature
 
-
-# 7 Afficheur LCD
+# 7  Afficheur LCD
 
 # 8  Validation de la carte
 
-# 8 Connectique
+# 8  Connectique
 
 # 9  Change Logs :
