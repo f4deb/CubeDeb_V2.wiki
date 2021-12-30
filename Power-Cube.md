@@ -22,8 +22,9 @@ Cette carte doit :
 # 4  PCB
 ![](https://github.com/f4deb/wiki-img/tree/master/cube/powercube/B.CU.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/F.CU.png)
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/BOTTOM-SILK.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/TOP-SILK.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/BOTTOM-SILK.png)
+
 
 # 5  Vues 3D
 ![https://github.com/f4deb/wiki-img/blob/master/mechanical%20power%20board/V1-01/3D1.png](https://github.com/f4deb/wiki-img/blob/master/mechanical%20power%20board/V1-01/3D1.png)
