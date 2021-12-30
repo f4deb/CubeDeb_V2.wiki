@@ -2,8 +2,7 @@
 
 ##1.1 Présentation
 
-Afin de ne pas avoir une grande carte, donc longue et difficile à produire, il a été décidé de diviser la Mechanical Main Board en plusieurs petites cartes.
-La première de ces cartes est la Mechanical Power Board, elle est chargée de faire le lien entre la Power Board et les deux cartes Mechanical Main Board à base de PIC32.
+
 
 ##1.2  Cahier des charges
 Cette carte doit avoir :
@@ -13,7 +12,9 @@ Cette carte doit avoir :
 
 
 # 3  Schéma Structurel
-![SCHEMA](https://github.com/f4deb/wiki-img/blob/master/mechanical%20power%20board/V1-01/SCH-1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-3.png)
 # 4  PCB
 ![PCB1](https://github.com/f4deb/wiki-img/blob/master/mechanical%20power%20board/V1-01/PCB1-1.png)
 
