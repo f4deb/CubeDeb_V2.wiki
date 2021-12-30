@@ -20,7 +20,7 @@ Cette carte doit :
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-2.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-3.png)
 # 4  PCB
-![](https://github.com/f4deb/wiki-img/tree/master/cube/powercube/B.CU.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/B.CU.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/F.CU.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/TOP-SILK.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/BOTTOM-SILK.png)
