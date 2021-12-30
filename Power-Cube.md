@@ -3,7 +3,7 @@
 ## 1.1 Présentation
 Carte de gestion des alimentations. 
 La tension d'entrée peut varier de 6V à 24V.
-Elle fournira les tensions permettant le bon fonctionnement des cartes connectées au BUS.
+Elle fournira les tensions permettant le bon fonctionnement des cartes connectées au BUS du Cube.
 
 ## 1.2  Cahier des charges
 Cette carte doit :
