@@ -1,13 +1,17 @@
-#1  Description de la carte Power Cube V2-00
+# 1  Description de la carte Power Cube V2-00
 
-##1.1 Présentation
+## 1.1 Présentation
+Carte de gestion des alimentations. 
+La tension d'entrée peut varier de 6V à 24V.
+Elle fournira les tensions permettant le bon fonctionnement des cartes connectées au BUS.
 
-
-
-##1.2  Cahier des charges
-Cette carte doit avoir :
-
-
+## 1.2  Cahier des charges
+Cette carte doit :
+- fournir une tension de 12V
+- fournir une tension de 5V pour l'analogique
+- fournir une tension de 5V pour le numérique
+- fournir une tension de 3V3 pour le numérique
+- mesurer le courant consommer sur le 12V
 # 2  Schéma fonctionnel
 
 
