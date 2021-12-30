@@ -7,8 +7,9 @@
 - MicroControleur : PIC32
 
 ## 1.4 Mecanique
-Dimension du Cube : 10cm x 10cm x 10cm
-Dimension des cartes : 95.25cm x 95.25cm
+
+Dimension du Cube : 10cm x 10cm x 10cm  
+Dimension des cartes : 95.25cm x 95.25cm  
 
 
 # 2 Le BUSCUBE
