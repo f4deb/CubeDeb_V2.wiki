@@ -16,18 +16,20 @@ Cette carte doit :
 
 
 # 3  Schéma Structurel
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-1.png)
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-2.png)
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/power_cube-3.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/power_cube-1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/power_cube-2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/power_cube-3.png)
 # 4  PCB
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/B.CU.png)
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/F.CU.png)
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/TOP-SILK.png)
-![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/BOTTOM-SILK.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/B.CU.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/F.CU.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/TOP-SILK.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/BOTTOM-SILK.png)
 
 
 # 5  Vues 3D
-![https://github.com/f4deb/wiki-img/blob/master/mechanical%20power%20board/V1-01/3D1.png](https://github.com/f4deb/wiki-img/blob/master/mechanical%20power%20board/V1-01/3D1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/3D1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/3D2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/powercube/V2-00/3D3.png)
 
 # 6  Nomenclature
 
