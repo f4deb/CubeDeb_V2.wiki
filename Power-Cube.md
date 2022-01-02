@@ -12,8 +12,9 @@ Cette carte doit :
 - fournir une tension de 5V pour le numérique
 - fournir une tension de 3V3 pour le numérique
 - mesurer le courant consommer sur le 12V
-# 2  Schéma fonctionnel
 
+# 2  Schéma fonctionnel
+![](https://github.com/f4deb/draw-io/blob/master/CubElec-POWER%20BOARD.drawio.png)
 
 # 3  Schéma Structurel
 
