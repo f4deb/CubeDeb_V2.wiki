@@ -86,9 +86,6 @@ U2001-U2004|	L5973D|	Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.
 
 # 8  Change Logs :
 
-V2-00 : Version de base
-
-->V2-00 
-           
+V1-00 : Version de Base           
 
 # 9 PHOTOS
