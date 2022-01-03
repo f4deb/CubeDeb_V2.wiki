@@ -4,7 +4,12 @@
 
 ## 1.2  Cahier des charges
 Cette carte doit :
-
+- Connecteur ICD3 RJ12
+- Connecteur USB
+- Connecteur GH4 JST => UART0-5V
+- Deux leds bicolores
+- Contrôle des tensions d'alim sur entrées analogiques
+- Horloge 32.768Khz Timer1
 - Reférence de tension de 2.048V fournit par un MCP1501 de chez Microchip
 - I2C1 => EEPROM 24LC1025 Adresse : 0
 - I2C1 => Capteur de Température LM75A Adresse : 0
