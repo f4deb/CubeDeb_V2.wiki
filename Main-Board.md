@@ -25,6 +25,7 @@ C1|	C|	Capacitor_SMD:C_0603_1608Metric|
 
 # 8  Change Logs :
 
-V2-00 : Version de Base           
+V2-00 : Version de Base     
+V2-10 : Ajout condensateur 10F/2.7V en série avec C204      
 
 # 9 PHOTOS
