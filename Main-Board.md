@@ -6,6 +6,11 @@
 Cette carte doit :
 
 - Reférence de tension de 2.048V fournit par un MCP1501 de chez Microchip
+- I2C1 => EEPROM 24LC1025 Adresse : 0
+- I2C1 => Capteur de Température LM75A Adresse : 0
+- I2C1 => Horloge Temps Réel PCF8563T 
+- I2C1 => Contrôleur afficheur 4x 7 Segments 
+- 4 Afficheurs 7 segments 0.28"
 
 
 # 2  Schéma fonctionnel
