@@ -5,6 +5,8 @@
 ## 1.2  Cahier des charges
 Cette carte doit :
 
+- Reférence de tension de 2.048V fournit par un MCP1501 de chez Microchip
+
 
 # 2  Schéma fonctionnel
 
