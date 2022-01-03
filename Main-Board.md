@@ -12,7 +12,9 @@ Cette carte doit :
 
 
 # 3  Schéma Structurel
-
+https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/MAIN-SCH1.png
+https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/MAIN-SCH2.png
+https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/MAIN-SCH3.png
 # 4  PCB
 
 # 5  Vues 3D
