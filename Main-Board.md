@@ -1,4 +1,4 @@
-# 1  Description de la carte Power Cube V1-00
+# 1  Description de la carte Main Board V2-00
 
 ## 1.1 Présentation
 
