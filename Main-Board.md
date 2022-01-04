@@ -19,7 +19,7 @@ Cette carte doit :
 
 
 # 2  Schéma fonctionnel
-
+![](https://github.com/f4deb/draw-io/blob/master/CubElec-CPUV2-00.drawio.png)
 
 # 3  Schéma Structurel
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/MAIN-SCH1.png)
