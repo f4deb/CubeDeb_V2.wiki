@@ -26,7 +26,10 @@ Cette carte doit :
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/MAIN-SCH2.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/MAIN-SCH3.png)
 # 4  PCB
-
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/PCB1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/PCB2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/PCB3.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/PCB4.png)
 # 5  Vues 3D
 
 # 6  Nomenclature
