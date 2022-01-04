@@ -31,7 +31,9 @@ Cette carte doit :
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/PCB3.png)
 ![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/PCB4.png)
 # 5  Vues 3D
-
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/3D1.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/3D2.png)
+![](https://github.com/f4deb/wiki-img/blob/master/cube/MAIN/V2-00/3D3.png)
 # 6  Nomenclature
 
 LABEL | Valeur | Empreinte |
