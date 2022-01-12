@@ -48,6 +48,7 @@ V2-00 : Version de Base
 V2-10 : Ajout condensateur 10F/2.7V en série avec C204      
         C3012 : 100nF -> 2.2µF
         Ajout condensateur 300pF sur OUT de U2002
+        Modification empreinte quartz 24Mhz
 
 
 # 9 PHOTOS
